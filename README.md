@@ -64,6 +64,7 @@ const ME: Rene = Rene {
 
 <p align="center">
   <a href="https://github.com/Ninso112/ytm-rs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=ytm-rs&theme=tokyonight&hide_border=true&border_radius=10" alt="ytm-rs" /></a>
+  <a href="https://github.com/Ninso112/papercrab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=papercrab&theme=tokyonight&hide_border=true&border_radius=10" alt="papercrab" /></a>
   <a href="https://github.com/Ninso112/rustwhy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=rustwhy&theme=tokyonight&hide_border=true&border_radius=10" alt="rustwhy" /></a>
   <a href="https://github.com/Ninso112/oxid"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=oxid&theme=tokyonight&hide_border=true&border_radius=10" alt="oxid" /></a>
   <a href="https://github.com/Ninso112/rexit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=rexit&theme=tokyonight&hide_border=true&border_radius=10" alt="rexit" /></a>
