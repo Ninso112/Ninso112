@@ -24,7 +24,7 @@ struct Rene {
     location: &'static str,
     os: &'static str,
     editor: &'static str,
-    languages: [&'static str; 4],
+    languages: [&'static str; 5],
     currently: &'static str,
     motto: &'static str,
 }
@@ -33,8 +33,8 @@ const ME: Rene = Rene {
     location: "Germany 🇩🇪",
     os: "Arch Linux + niri",
     editor: "Neovim",
-    languages: ["Rust", "Python", "TypeScript", "Shell"],
-    currently: "Hacking on ytm-rs, a native YouTube Music client",
+    languages: ["Rust", "Kotlin", "Python", "TypeScript", "Shell"],
+    currently: "Hacking on Aeri, a native YouTube Music client",
     motto: "If it can be a fast TUI, it should be a fast TUI.",
 };
 ```
@@ -50,7 +50,7 @@ const ME: Rene = Rene {
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,python,ts,js,bash,html,css,nodejs&theme=dark" alt="languages" />
+    <img src="https://skillicons.dev/icons?i=rust,kotlin,python,ts,js,bash,html,css,nodejs&theme=dark" alt="languages" />
     <br/>
     <img src="https://skillicons.dev/icons?i=arch,linux,neovim,git,github,githubactions,docker,sqlite&theme=dark" alt="tools" />
     <br/>
@@ -62,17 +62,20 @@ const ME: Rene = Rene {
 
 ### 🚀 Featured projects
 
-<p align="center">
-  <a href="https://github.com/Ninso112/ytm-rs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=ytm-rs&theme=tokyonight&hide_border=true&border_radius=10" alt="ytm-rs" /></a>
-  <a href="https://github.com/Ninso112/papercrab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=papercrab&theme=tokyonight&hide_border=true&border_radius=10" alt="papercrab" /></a>
-  <a href="https://github.com/Ninso112/rustwhy"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=rustwhy&theme=tokyonight&hide_border=true&border_radius=10" alt="rustwhy" /></a>
-  <a href="https://github.com/Ninso112/oxid"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=oxid&theme=tokyonight&hide_border=true&border_radius=10" alt="oxid" /></a>
-  <a href="https://github.com/Ninso112/rexit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=rexit&theme=tokyonight&hide_border=true&border_radius=10" alt="rexit" /></a>
-  <a href="https://github.com/Ninso112/NovaFetch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=NovaFetch&theme=tokyonight&hide_border=true&border_radius=10" alt="NovaFetch" /></a>
-  <a href="https://github.com/Ninso112/MindForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=MindForge&theme=tokyonight&hide_border=true&border_radius=10" alt="MindForge" /></a>
-  <a href="https://github.com/Ninso112/RathausRot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=RathausRot&theme=tokyonight&hide_border=true&border_radius=10" alt="RathausRot" /></a>
-  <a href="https://github.com/Ninso112/Shapio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ninso112&repo=Shapio&theme=tokyonight&hide_border=true&border_radius=10" alt="Shapio" /></a>
-</p>
+| Project | What it does | Built with |
+|---|---|---|
+| [**Questhold**](https://github.com/Ninso112/Questhold) | AI-powered to-do RPG for households: chores become quests with XP and short stories. Rust server, Android app | Rust, Kotlin |
+| [**Schirmwerk**](https://github.com/Ninso112/Schirmwerk) | Digital game master screen for *How to be a Hero*: campaigns, dice, combat, maps, optional AI assistant | Rust |
+| [**papercrab**](https://github.com/Ninso112/papercrab) | Scan paper stacks into clean, searchable PDFs with any SANE scanner on Linux | Rust |
+| [**rustwhy**](https://github.com/Ninso112/rustwhy) | Linux diagnostics suite that explains *why* your system behaves the way it does | Rust |
+| [**NovaFetch**](https://github.com/Ninso112/NovaFetch) | Fast system info CLI with a tree layout and ASCII art | Rust |
+| [**oxid**](https://github.com/Ninso112/oxid) | Keyboard-driven TUI for Markdown notes with fuzzy search | Rust |
+| [**rexit**](https://github.com/Ninso112/rexit) | Rice-ready TUI power menu for Linux window managers | Rust |
+| [**MindForge**](https://github.com/Ninso112/MindForge) | Fast, keyboard-driven mind mapping in the browser | TypeScript |
+| [**RathausRot**](https://github.com/Ninso112/RathausRot) | Matrix bot that watches council information systems and reviews new documents with AI | Python |
+| [**Shapio**](https://github.com/Ninso112/Shapio) | Sharepic generator with 20 templates and PNG export | JavaScript |
+
+**Contributing to:** [Aeri](https://github.com/grapedjuice/aeri), a native YouTube Music desktop app in Rust, and [Aeri for Android](https://github.com/grapedjuice/aeri-mobile), its Kotlin companion.
 
 <details>
 <summary><b>🔍 The <code>*why</code> toolkit: Linux diagnostics that explain instead of just listing</b></summary>
@@ -108,8 +111,8 @@ const ME: Rene = Rene {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ninso112&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true&rank_icon=github" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ninso112&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ninso112&theme=tokyonight" alt="stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ninso112&theme=tokyonight" alt="top languages" />
 </p>
 
 <p align="center">
