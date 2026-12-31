@@ -81,17 +81,23 @@ const ME: Rene = Rene {
 <summary><b>🔍 The <code>*why</code> toolkit: Linux diagnostics that explain instead of just listing</b></summary>
 <br/>
 
-| Tool | Answers the question |
+[**rustwhy**](https://github.com/Ninso112/rustwhy) combines 13 diagnostic modules in one Rust CLI. It replaces my earlier Python tools (`cpuwhy`, `gpuwhy` and others), which are now archived.
+
+| Command | Answers the question |
 |---|---|
-| [`rustwhy`](https://github.com/Ninso112/rustwhy) | **All of the below in one Rust CLI**, with 13 diagnostic modules |
-| [`cpuwhy`](https://github.com/Ninso112/cpuwhy) | Why is my CPU busy? |
-| [`gpuwhy`](https://github.com/Ninso112/gpuwhy) | Why is my GPU idle or overloaded? |
-| [`tempwhy`](https://github.com/Ninso112/tempwhy) | Why is my system running hot or throttling? |
-| [`iowhy`](https://github.com/Ninso112/iowhy) | Why is disk I/O so high? |
-| [`battwhy`](https://github.com/Ninso112/battwhy) | Why is my battery draining so fast? |
-| [`sleepwhy`](https://github.com/Ninso112/sleepwhy) | Why won't my system suspend? |
-| [`usbwhy`](https://github.com/Ninso112/usbwhy) | Why is this USB device misbehaving? |
-| [`mountwhy`](https://github.com/Ninso112/mountwhy) | Why is this mount slow or broken? |
+| `rustwhy boot` | Why does my system boot so slowly? |
+| `rustwhy cpu` | Why is my CPU busy? |
+| `rustwhy mem` | Why is my memory full? |
+| `rustwhy disk` | Why is my disk full? |
+| `rustwhy io` | Why is disk I/O so high? |
+| `rustwhy net` | Why is my network slow? |
+| `rustwhy fan` | Why is my fan spinning up? |
+| `rustwhy temp` | Why is my system running hot or throttling? |
+| `rustwhy gpu` | Why is my GPU idle or overloaded? |
+| `rustwhy batt` | Why is my battery draining so fast? |
+| `rustwhy sleep` | Why won't my system suspend? |
+| `rustwhy usb` | Why is this USB device misbehaving? |
+| `rustwhy mount` | Why is this mount slow or broken? |
 
 </details>
 
