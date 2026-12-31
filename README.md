@@ -81,7 +81,7 @@ const ME: Rene = Rene {
 <summary><b>🔍 The <code>*why</code> toolkit: Linux diagnostics that explain instead of just listing</b></summary>
 <br/>
 
-[**rustwhy**](https://github.com/Ninso112/rustwhy) combines 13 diagnostic modules in one Rust CLI. It replaces my earlier Python tools (`cpuwhy`, `gpuwhy` and others), which are now archived.
+[**rustwhy**](https://github.com/Ninso112/rustwhy) combines 14 diagnostic modules in one Rust CLI. It replaces my earlier Python tools (`cpuwhy`, `gpuwhy` and others), which are now archived.
 
 | Command | Answers the question |
 |---|---|
@@ -96,6 +96,7 @@ const ME: Rene = Rene {
 | `rustwhy gpu` | Why is my GPU idle or overloaded? |
 | `rustwhy batt` | Why is my battery draining so fast? |
 | `rustwhy sleep` | Why won't my system suspend? |
+| `rustwhy wake` | Why did my system wake up? |
 | `rustwhy usb` | Why is this USB device misbehaving? |
 | `rustwhy mount` | Why is this mount slow or broken? |
 
